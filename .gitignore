@@ -1,0 +1,18 @@
+# Gradle / Android
+.gradle/
+build/
+*/build/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+# Signing material - NEVER commit
+*.keystore
+*.jks
+keystore.properties
+# IDE
+.idea/
+*.iml
+.vscode/
+.DS_Store
+__pycache__/
