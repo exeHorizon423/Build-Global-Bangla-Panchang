@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.GlobalBanglaPanchang" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/window_cream</item>
+        <item name="android:colorPrimary">#C25E00</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>
