@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Calendar page: rounded cream card with saffron header, gold sun mark. Original artwork. -->
+    <path android:fillColor="#FFFFFF" android:pathData="M30,32h48a6,6 0 0 1 6,6v38a6,6 0 0 1 -6,6h-48a6,6 0 0 1 -6,-6v-38a6,6 0 0 1 6,-6z" />
+    <path android:fillColor="#E0831E" android:pathData="M30,32h48a6,6 0 0 1 6,6v6h-60v-6a6,6 0 0 1 6,-6z" />
+    <path android:fillColor="#B8860B" android:pathData="M42,26h4v10h-4z" />
+    <path android:fillColor="#B8860B" android:pathData="M62,26h4v10h-4z" />
+    <path android:fillColor="#F4B23A" android:pathData="M54,52m-11,0a11,11 0 1,1 22,0a11,11 0 1,1 -22,0" />
+    <path android:fillColor="#C25E00" android:pathData="M54,52m-5.5,0a5.5,5.5 0 1,1 11,0a5.5,5.5 0 1,1 -11,0" />
+    <path android:fillColor="#E0831E" android:pathData="M34,70h6v5h-6z" />
+    <path android:fillColor="#E0831E" android:pathData="M45,70h6v5h-6z" />
+    <path android:fillColor="#E0831E" android:pathData="M56,70h6v5h-6z" />
+    <path android:fillColor="#E0831E" android:pathData="M67,70h6v5h-6z" />
+</vector>
